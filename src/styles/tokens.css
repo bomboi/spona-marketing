@@ -42,6 +42,8 @@
   --ref-red-50:    #ffeded;
   /* Info — cyan / Focus — teal */
   --ref-cyan-500:  #17a2b8;
+  --ref-blue-700:  #1d5fbf;
+  --ref-blue-300:  #8db7ff;
   --ref-teal-400:  #2dd4bf;
   /* Neutrals */
   --ref-white:     #ffffff;
@@ -84,6 +86,7 @@
 
   /* Order status mark — the same arc the app draws */
   --spona-order-status-in-progress: var(--ref-gray-700);
+  --spona-order-status-in-production: var(--ref-blue-700);
   --spona-order-status-ready:       var(--ref-green-700);
   --spona-order-status-track:       var(--ref-gray-400);
 
@@ -225,6 +228,7 @@
   --spona-color-success-text:   var(--ref-green-300);
   --spona-order-status-in-progress: var(--ref-gray-400);
   --spona-order-status-track:       #3a4552;
+  --spona-order-status-in-production: var(--ref-blue-300);
   --spona-color-secondary-tint: rgba(255, 186, 0, 0.16);
   --spona-color-danger-tint:    rgba(220, 53, 69, 0.16);
   --spona-color-warning-tint:   rgba(255, 186, 0, 0.16);
@@ -239,6 +243,8 @@
   --spona-surface-page:    var(--ref-gray-150);
   --spona-surface-card:    var(--ref-white);
   --spona-surface-muted:   var(--ref-gray-200);
+  --spona-surface-sunken:  var(--ref-gray-100);
+  --spona-color-danger-tint:    var(--ref-red-50);
   --spona-color-text-primary:   var(--ref-gray-800);
   --spona-color-text-secondary: var(--ref-gray-600);
   --spona-color-text-tertiary:  var(--ref-gray-400);
@@ -249,5 +255,22 @@
   --spona-color-secondary-tint: var(--ref-amber-50);
   --spona-order-status-in-progress: var(--ref-gray-700);
   --spona-order-status-track:       var(--ref-gray-400);
+  --spona-order-status-in-production: var(--ref-blue-700);
   color: var(--spona-color-text-primary);
+}
+
+/* The notebook page in the hero is paper in every theme */
+:root {
+  --ref-paper:        #fcfaf3;
+  --ref-paper-square: #d3deeb;
+  --ref-paper-margin: #e9a6a6;
+  --ref-paper-shade:  rgba(120, 100, 60, 0.07);
+  --ref-ink-blue:     #233f8f;
+  --ref-ink-red:      #c4312b;
+  --spona-notebook-paper:   var(--ref-paper);
+  --spona-notebook-square:  var(--ref-paper-square);
+  --spona-notebook-margin:  var(--ref-paper-margin);
+  --spona-notebook-shade:   var(--ref-paper-shade);
+  --spona-notebook-ink:     var(--ref-ink-blue);
+  --spona-notebook-red-ink: var(--ref-ink-red);
 }

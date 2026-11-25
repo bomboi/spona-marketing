@@ -41,7 +41,7 @@ export default function RequestForm({ onClose }) {
       return
     }
     if (phone.replace(/\D/g, '').length < MINIMUM_PHONE_DIGITS) {
-      setErrorMessage('Upišite broj telefona, da bismo mogli da Vas pozovemo.')
+      setErrorMessage('Upišite broj telefona, da bismo mogli da vas pozovemo.')
       return
     }
     setErrorMessage('')
@@ -58,9 +58,9 @@ export default function RequestForm({ onClose }) {
   if (isSent) {
     return (
       <Dialog labelledBy="request-thanks-title" onClose={onClose}>
-        <h2 id="request-thanks-title">Hvala! Primili smo Vaš zahtev.</h2>
+        <h2 id="request-thanks-title">Hvala! Primili smo vaš zahtev.</h2>
         <p className="dialog__text">
-          Javljamo Vam se još danas. Ako ste pisali posle 20 časova ili vikendom, zovemo prvog sledećeg radnog dana.
+          Javljamo vam se još danas. Ako ste pisali posle 20 časova ili vikendom, zovemo prvog sledećeg radnog dana.
         </p>
         <button className="button button--tonal" type="button" onClick={onClose}>U redu</button>
       </Dialog>
@@ -72,7 +72,7 @@ export default function RequestForm({ onClose }) {
       <form className="request-form" onSubmit={submitRequest} noValidate>
         <h2 id="request-form-title">Probajte Sponu besplatno 30 dana</h2>
         <p className="dialog__text">
-          Ostavite ime i broj telefona. Javljamo Vam se istog dana.
+          Ostavite ime i broj telefona. Javljamo vam se istog dana.
         </p>
         <input
           className="request-form__honeypot"

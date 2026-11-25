@@ -1,25 +1,25 @@
-// One made-up order, shown in the hero, the steps and the explanations, so every number on the page agrees.
+// One made-up day in one made-up workshop, so every name, date and number on the page agrees.
 export const exampleOrder = {
-  number: '26001',
-  title: 'Kuhinja po meri',
-  customer: 'Milan Petrović',
-  deadline: '12. 12. 2026.',
+  title: 'Kuhinja Petrović',
+  customerSurname: 'Petrović',
   deadlineShort: '12. 12.',
-  total: '248.000',
-  deposit: '100.000',
-  depositDate: '12. 11. 2026.',
-  secondPayment: '80.000',
-  secondPaymentDate: '28. 11. 2026.',
-  paid: '180.000',
+  deliveryDay: 'u subotu 12. 12.',
   leftToPay: '68.000',
-  paidPercent: 73,
-  cost: '186.600',
-  profit: '61.400',
-  margin: '24,8 %',
-  note: 'Ploča: pozvati Marka',
-  articles: [
-    { name: 'Donji elementi', price: '96.000' },
-    { name: 'Gornji elementi', price: '84.000' },
-    { name: 'Radna ploča, hrast', price: '68.000' },
-  ],
+}
+
+export const exampleQuote = {
+  title: 'Plakar',
+  customer: 'Ana Jovanović',
+  total: '186.000',
+  sentDaysAgo: 3,
+}
+
+export const exampleDay = {
+  weekdayAndDate: 'Petak, 11. decembar',
+  workerName: 'Stefan',
+  driverName: 'Marko',
+  workshopName: 'Stolarija Jović',
+  amountOwed: 412000,
+  profitThisMonth: 184200,
+  paidToday: 80000,
 }

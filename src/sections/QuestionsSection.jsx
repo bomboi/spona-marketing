@@ -1,18 +1,22 @@
 import { Chevron } from '../components/AppElements.jsx'
+import { PHONE_NUMBER_DISPLAY, PHONE_NUMBER_LINK } from '../contact.js'
 
 const QUESTIONS = [
-  { question: 'Da li Spona izdaje fiskalni račun?', answer: 'Ne. Spona pravi predračun i radni nalog. Fiskalni račun i e-fakturu izdajete kao i do sada.' },
-  { question: 'Treba li mi računar?', answer: 'Ne mora. Spona radi u pregledaču na telefonu, tabletu i računaru. Ništa se ne instalira.' },
-  { question: 'Ko unosi podatke na početku?', answer: 'Mi, zajedno sa Vama. Za pola sata unesemo Vaše kupce i proizvode.' },
-  { question: 'Šta ako odustanem?', answer: 'Ništa ne plaćate. Proba traje 30 dana i ne tražimo platnu karticu.' },
-  { question: 'Ko vidi moje podatke?', answer: 'Samo Vaša firma, i to po ulogama: radnik vidi svoj posao, a cene, uplate i zaradu vidite Vi.' },
+  { question: 'Da li vozač mora da ima nalog?', answer: 'Ne mora. Pošaljete mu link na Viber i to je to. Link važi samo tog dana i samo na njegovom telefonu.' },
+  { question: 'Da li moram nešto da instaliram?', answer: 'Ne morate. Spona radi u pregledaču, kao svaki sajt. Na telefonu je stavite na početni ekran i radi kao aplikacija, sa obaveštenjima.' },
+  { question: 'Vidi li se ko je šta menjao?', answer: 'Vidi se. Kod svake izmene piše ko je menjao, kada i šta tačno.' },
+  { question: 'Da li Spona izdaje fiskalni račun?', answer: 'Ne. Spona pravi ponude, predračune, radne naloge i otpremnice. Fiskalni račun i e-fakturu izdajete kao i do sada.' },
+  { question: 'Šta ako mi se ne svidi?', answer: 'Ništa ne plaćate. Proba traje 30 dana, bez ugovora i bez kartice.' },
 ]
 
 export default function QuestionsSection() {
   return (
-    <section className="band band--white" aria-labelledby="questions-title">
-      <div className="page-width">
-        <h2 className="section-title" id="questions-title">Pitanja.</h2>
+    <section className="band" aria-labelledby="questions-title">
+      <div className="page-width questions-layout">
+        <div className="questions-layout__intro">
+          <h2 className="section-title" id="questions-title">Pitanja.</h2>
+          <p>Nema odgovora ovde? Pozovite <a href={PHONE_NUMBER_LINK}>{PHONE_NUMBER_DISPLAY}</a> ili pišite na Viber.</p>
+        </div>
         <div className="questions">
           {QUESTIONS.map(({ question, answer }, index) => (
             <details className="question" key={question} open={index === 0}>
