@@ -303,6 +303,7 @@ h1, h2, h3 { text-wrap: balance; }
 .price-band__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 28px var(--spona-space-16); }
 .price-band__figure { font-size: clamp(3.5rem, 8vw, 6.5rem); font-weight: 800; letter-spacing: -0.06em; line-height: 0.9; font-variant-numeric: tabular-nums; }
 .price-band__figure small { display: block; margin-top: 10px; font-size: clamp(1.125rem, 1.8vw, 1.5rem); letter-spacing: -0.02em; }
+.price-band__regular { margin-top: 12px; font-size: clamp(1.125rem, 1.8vw, 1.375rem); font-weight: 700; letter-spacing: -0.01em; }
 .price-band__line { margin-top: 14px; font-size: clamp(1.375rem, 2.4vw, 1.875rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
 .price-band__side { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; min-width: 0; font-size: 1.125rem; }
 .price-band__small { font-size: 1rem; }

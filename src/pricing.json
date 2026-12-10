@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "plans": [
+    { "plan": "starter", "regularPrice": 2900, "userLimit": 3, "siteLine": "Mala radionica, do 3 čoveka." },
+    { "plan": "standard", "regularPrice": 6500, "userLimit": 10, "siteLine": "Majstori, partneri i sve mogućnosti su uključeni." },
+    { "plan": "custom", "regularPrice": null, "userLimit": null, "siteLine": "Više od 10 ljudi? Dogovorićemo se." }
+  ],
+  "discountPrices": { "starter": 2200, "standard": 4900 }
+}
