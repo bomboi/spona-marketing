@@ -14,7 +14,7 @@ export default function ClosingSection() {
         <div className="closing__actions">
           <button className="button button--primary button--large" type="button" onClick={openRequestForm}>Probajte besplatno</button>
           <a className="closing__phone" href={PHONE_NUMBER_LINK}>{PHONE_NUMBER_DISPLAY}</a>
-          <span>Radnim danima od 13 do 20h, i na Viberu</span>
+          <span>Pozovite ili pišite na Viber</span>
         </div>
       </div>
       <Footer />

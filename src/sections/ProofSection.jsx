@@ -1,7 +1,7 @@
 const FACTS = [
   { headline: 'Od 2022.', line: 'radi svaki dan u Arbor nameštaju' },
   { headline: 'Pola sata', line: 'i sve je uneto. To radimo zajedno.' },
-  { headline: 'Živ čovek', line: 'na telefonu i Viberu, radnim danima od 13 do 20h' },
+  { headline: 'Živ čovek', line: 'na telefonu i Viberu, kad god vam zatreba' },
   { headline: 'Bez instalacije', line: 'na telefonu, tabletu i računaru' },
 ]
 
